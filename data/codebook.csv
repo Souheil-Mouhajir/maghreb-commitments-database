@@ -1,0 +1,48 @@
+﻿column,sheet,type,definition
+id,"Agreements, Financing agreements, Trade notices",text,Permanent identifier. Numbers are not reused.
+title_fr,"Agreements, Financing agreements, Trade notices",text,"Title of the agreement in French, cleaned."
+counterpart,"Agreements, Trade notices",text,"Other party to a bilateral agreement, in English. Empty for multilateral agreements and for most agreements with organisations."
+counterpart_iso3,"Agreements, Trade notices",code,ISO 3166 three letter code. Former codes are used for Yugoslavia (YUG) and the German Democratic Republic (DDR).
+counterpart_type,Agreements,category,State; International organisation; Multilateral
+region,"Agreements, Trade notices",category,"Europe; Arab world, Turkey and Israel; Sub-Saharan Africa; Asia; Americas; International organisation; Multilateral. Trade notices also use Not identified."
+subject,Agreements,category,"One subject per agreement, from the title: Civil protection and public administration; Culture, education and science; Customs; Defence and security; Diplomatic relations and general cooperation; Fisheries, agriculture, environment and energy; Health; Intellectual property; International institutions; Justice; Labour and social protection; Property and compensation; Rights and movement of persons; Taxation; Tourism and crafts; Trade and investment; Transport and communications; Other"
+signature_date,"Agreements, Financing agreements",date,Date of signature or adoption given in the title.
+approval_act_type,Agreements,category,"Approval law, promulgated by dahir; Ratification act; Single act of ratification and publication; Publication dahir only; Accession act; Dahir submitting the treaty to referendum"
+approval_act_no,Agreements,text,"Number of the act that approved or ratified the agreement. For a single act of ratification and publication, the number is in publication_act_no."
+approval_gazette_no,Agreements,text,Gazette issue that printed the approval act.
+approval_gazette_date,Agreements,date,Date of that issue.
+publication_act_no,Agreements,text,Number of the act that ordered publication of the agreement.
+publication_act_date,Agreements,date,Date on which that act was signed.
+publication_gazette_no,Agreements,text,"Gazette issue that printed the publication act. The prefix ""Conventions edition"" marks the separate series for treaties."
+publication_gazette_date,Agreements,date,Date of that issue.
+days_signature_to_publication,Agreements,integer,Days from signature_date to publication_gazette_date.
+days_approval_to_publication,Agreements,integer,Days from approval_gazette_date to publication_gazette_date.
+publication_status,Agreements,category,"Published; No publication found; Published with the ratification act; Ratified, text not printed with the act; Ratified, gazette page not read"
+reference_year,Agreements,integer,Year of the first gazette issue recorded for the agreement.
+ratification_basis,Agreements,category,How the publication page describes ratification: Dated instruments; Reciprocal notifications; Page not legible. Empty when the page was not coded.
+ratification_date,Agreements,date,"Date of deposit or exchange of instruments, read on the publication page."
+days_ratification_to_publication,Agreements,integer,Days from ratification_date to publication_gazette_date.
+gazette_pdf_page,Agreements,integer,Page of the gazette PDF that carries the publication act.
+external_status,Agreements,category,"In force; Not on the ratification list; Ratified; Not on the list of agreements in force; Not in force; Approved by the partner, entry into force not found; Provisionally applied; Replaced, never recorded as in force"
+external_ratification_date,Agreements,date,Date of ratification or accession by Morocco given by the external source.
+external_entry_into_force_date,Agreements,date,Date of entry into force given by the external source.
+external_source_url,Agreements,address,Source of external_status.
+external_source_url_2,Agreements,address,Second source.
+external_note,Agreements,text,Comment on the external source.
+instrument,Financing agreements,category,Loan or credit; State guarantee; International bond issue; Debt rescheduling or conversion; Hedging contract; Amendment to an earlier agreement
+lender,Financing agreements,text,"Lender, creditor or bank that signed with Morocco. Public lenders of one country are grouped under one label where the titles name several agencies."
+lender_type,Financing agreements,category,Multilateral; State or public agency; Commercial bank; Bond market; Foreign supplier
+lender_country_iso3,Financing agreements,code,"ISO 3166 code of the country of a bilateral or commercial lender. CSK is Czechoslovakia. Empty for multilateral lenders, consortia and bonds."
+amount,Financing agreements,number,"First amount named in the title or in the source given in amount_source, in units of currency. Not adjusted for inflation or exchange rates."
+currency,Financing agreements,code,"ISO 4217 code. Codes of former currencies are kept. XEU is the ECU, XDR the special drawing right, XUA the unit of account of the African Development Bank, MAF the Moroccan franc used until 1960. KDA is the Arab accounting dinar and XID the Islamic dinar, two codes made for this dataset."
+amount_2,Financing agreements,number,"Second amount named in the title or gazette text: a grant, a part in another currency, a second credit or the total loan of which the first amount is a tranche."
+currency_2,Financing agreements,code,Currency of amount_2.
+amount_source,Financing agreements,category,Title; Gazette text (the first article of the act); Lender list (public loan list of the lender). Empty when no amount was found.
+amount_source_url,Financing agreements,address,Address of the lender list.
+act_effect,Financing agreements,category,Approval; Authorisation to borrow; Grant of State guarantee
+act_type,Financing agreements,category,Decree; Royal decree; Dahir
+act_no,Financing agreements,text,Number of the act.
+act_date,Financing agreements,date,Date on which the act was signed.
+gazette_no,"Financing agreements, Trade notices",text,Gazette issue that printed the notice or the act. The Arabic edition is named where the act is listed only there.
+gazette_date,"Financing agreements, Trade notices",date,Date of that issue.
+title_fr_gazette,"Agreements, Financing agreements, Trade notices",text,"Title as collected from the official search engine or tables of contents. MA0438 and MA0447 were completed from the full heading of the act, and MA0430 carries a remark in square brackets."
