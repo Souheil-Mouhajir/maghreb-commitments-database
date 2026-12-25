@@ -5,6 +5,8 @@
   3,177 agreements, loans and trade notices coded from the Bulletin officiel, by Souheil Mouhajir.
 </p>
 
+<p align="center"><b><a href="https://souheil-mouhajir.github.io/maghreb-commitments-database/">Open the interactive page</a></b></p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/entries-3%2C177-darkgreen?style=for-the-badge" alt="3,177 entries">
   <img src="https://img.shields.io/badge/years-1956%20to%202025-darkgreen?style=for-the-badge" alt="1956 to 2025">
